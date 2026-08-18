@@ -47,14 +47,18 @@ $config = [
             ],
         ],
         'db' => $db,
-        /*
         'urlManager' => [
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'rules' => [
+                '/' => 'user-page/index',
+                'POST api/users/<id>' => 'user/update',
+                'DELETE api/users/<id>' => 'user/delete',
+                'GET,HEAD api/users/<id>' => 'user/view',
+                'POST api/users' => 'user/create',
+                'GET,HEAD api/users' => 'user/index',
             ],
         ],
-        */
     ],
     'params' => $params,
 ];
